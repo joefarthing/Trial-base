@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>iCandy Web Developer Trial</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-black">
+    <nav class="p-5 bg-white shadow md:flex md:items-center md:justify-between">
+      <div class="flex justify-between items-center">
+        <span class="cursor-pointer">
+          <a href="https://www.icandydesign.com/">
+            <img
+              class="h-10 inline text-black"
+              src="ICD-logo-code.svg"
+              alt="iCandy logo" />
+          </a>
+        </span>
+        <span class="text-3xl cursor-pointer mx-2 md:hidden block">
+          <ion-icon name="menu-outline" onclick="Menu(this)"></ion-icon>
+        </span>
+      </div>
+      <ul
+        class="md:flex md:items-center z-[4] md:z-auto md:static absolute bg-white w-full left-0 md:w-auto md:py-0 py-4 md:pl-0 pl-7 md:opacity-100 opacity-0 top-[-400px] transition-all ease-in duration-500">
+        <li class="mx-4 my-6 md:my-0 font-(family-name:Open_Sans)">
+          <a
+            href="#"
+            class="cursor-pointer text-m hover:text-amber-400 duration-500"
+            >Our Work</a
+          >
+        </li>
+        <li class="mx-4 my-6 md:my-0 font-(family-name:Open_Sans)">
+          <a
+            href="#"
+            class="cursor-pointer text-m hover:text-amber-400 duration-500"
+            >About</a
+          >
+        </li>
+        <li class="mx-4 my-6 md:my-0 font-(family-name:Open_Sans)">
+          <a
+            href="#"
+            class="cursor-pointer text-m hover:text-amber-400 duration-500"
+            >News</a
+          >
+        </li>
+        <li class="mx-4 my-6 md:my-0 font-(family-name:Open_Sans)">
+          <a
+            href="#"
+            class="cursor-pointer text-m hover:text-amber-400 duration-500"
+            >Team</a
+          >
+        </li>
+        <button
+          class="cursor-pointer bg-amber-400 text-neutral-950 font-(family-name:Open_Sans) duration-500 px-6 py-2 mx-4 hover:bg-amber-500">
+          Contact
+        </button>
+      </ul>
+    </nav>
+    <hr
+      class="hidden absolute md:my-28 md:block h-1 w-24 border-0 bg-amber-400 dark:bg-gray-700" />
+    <!-- Body content -->
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-4 md:mx-24 mx-4 mb-8">
+      <div
+        class="inline-flex w-full items-center justify-left my-26 col-span-3">
+        <span
+          class="text-5xl font-(family-name:Oswald-light) font-light absolute bg-black text-white dark:bg-gray-900 dark:text-white"
+          >GALLERY</span
+        >
+      </div>
+      <div class="col-span-6"></div>
+      <div
+        class="md:col-span-3 col-span-12 order-12 md:order-3 flex md:justify-end">
+        <button
+          class="w-200 h-10 cursor-pointer bg-amber-400 text-neutral-950 font-(family-name:Open_Sans) duration-500 px-6 py-2 mx-3- md:my-26 my-14 hover:bg-amber-500">
+          Discover Our Gallery
+        </button>
+      </div>
+
+      <div class="col-span-4 md:order-4 my-4">
+        <ul class="flex justify-left text-left">
+          <li class="text-white mr-4 text-left">
+            <a
+              href="#"
+              class="text-white hover:text-amber-400 cursor-pointer mr-4">
+              Gallery</a
+            >|
+          </li>
+          <li class="text-white mr-4">
+            <a
+              href="#"
+              class="text-white hover:text-amber-400 cursor-pointer mr-4"
+              >Category</a
+            >|
+          </li>
+          <li class="text-white">
+            <a
+              href="#"
+              class="text-white hover:text-amber-400 cursor-pointer mr-4"
+              >Subcategory</a
+            >
+          </li>
+        </ul>
+      </div>
+      <div class="col-span-8 md:order-5"></div>
+      <!-- Images -->
+      <div class="col-span-12 md:col-span-3 md:order-6">
+        <img class="w-max h-auto" src="Lion.jpg" alt="Lion looking into the distance of the dessert" />
+      </div>
+      <div class="col-span-12 md:col-span-6 order-10 md:order-6 md:row-span-2">
+        <div class="w-full h-full max-h-screen overflow-hidden">
+          <img
+            src="Elephant.jpg"
+            alt="Elephant drinking water "
+            class="w-full h-full object-cover object-center transform origin-center scale-120 md:scale-125 md:object-left" />
+        </div>
+      </div>
+      <div class="col-span-12 order-11 row-span-2 md:col-span-3 md:order-7">
+        <div class="w-full h-full max-h-screen overflow-hidden">
+          <img
+            src="Giraffes.jpg"
+            alt="Giraffes grazing on a tree"
+            class="w-full h-full object-cover object-[70%_50%] transform origin-center scale-125" />
+        </div>
+      </div>
+      <div class="col-span-12 order-9 md:col-span-3 md:order-8">
+        <img src="Flamingos.jpg" alt="Flamingos walking in a river" class="w-max h-auto" />
+      </div>
+      <div class="col-span-12 order-12 my-15">
+        <span
+          class="text-5xl font-(family-name:Oswald-light) font-light absolute bg-black text-white dark:bg-gray-900 dark:text-white"
+          >FEATURED ITEM SLICE</span
+        >
+      </div>
+      
+      </div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-12  flex-col  md:justify-between gap-6 md:mx-24 mx-4 mb-8">
+      <div class="col-span-12 md:col-span-9 ">
+        <p class="text-white text pr-9">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Pellentesque malesuada ligula sed tortor sollicitudin, a viverra
+            arcu commodo. Sed rhoncus, ligula nec porta .
+          </p></div>
+          <div class="col-span-12 md:col-span-3 flex justify-end"><button
+            class="w-full md:mx-7 md:w-52 p-1 cursor-pointer bg-amber-400 text-neutral-950 font-(family-name:Open_Sans) duration-500 hover:bg-amber-500">
+            View all
+          </button></div>
+          
+        </div>
+        <div class="hidden md:grid grid-cols-1 md:grid-cols-12  flex-col  md:justify-between gap-6 md:mx-24 mx-4 mb-8">
+      <div class="col-span-12 md:col-span-3 ">
+        <div class="flex flex-col">
+          <img src="Lion.jpg" alt="Lion looking into the distance of the dessert">
+          <h4 class="text-amber-400 text-2xl pt-6">FEATURED ITEM TITLE</h4>
+          <p class="text-white text pt-6">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Pellentesque malesuada ligula sed tortor sollicitudin, a viverra
+            arcu commodo. Sed rhoncus, ligula nec porta .
+          </p>
+          <button class=" mr-auto cursor-pointer bg-black outline-amber-400 outline-1 text-white text-left p-2 mt-7">
+            FIND OUT MORE
+            <ion-icon class="pl-5" name="chevron-forward-outline"></ion-icon>
+          </button>
+        </div>
+        </div>
+          <div class="col-span-12 md:col-span-3 ">
+            <div class="flex flex-col">
+          <img src="Lion.jpg" alt="Lion looking into the distance of the dessert">
+          <h4 class="text-amber-400 text-2xl pt-6">FEATURED ITEM TITLE</h4>
+          <p class="text-white text pt-6">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Pellentesque malesuada ligula sed tortor sollicitudin, a viverra
+            arcu commodo. Sed rhoncus, ligula nec porta .
+          </p>
+          <button class=" mr-auto cursor-pointer bg-black outline-amber-400 outline-1 text-white text-left p-2 mt-7">
+            FIND OUT MORE
+            <ion-icon class="pl-5" name="chevron-forward-outline"></ion-icon>
+          </button>
+        </div>
+          </div>
+           <div class="col-span-12 md:col-span-3 ">
+          <div class="flex flex-col">
+          <img src="Lion.jpg" alt="Lion looking into the distance of the dessert">
+          <h4 class="text-amber-400 text-2xl pt-6">FEATURED ITEM TITLE</h4>
+          <p class="text-white text pt-6">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Pellentesque malesuada ligula sed tortor sollicitudin, a viverra
+            arcu commodo. Sed rhoncus, ligula nec porta .
+          </p>
+          <button class=" mr-auto cursor-pointer bg-black outline-amber-400 outline-1 text-white text-left p-2 mt-7">
+            FIND OUT MORE
+            <ion-icon class="pl-5" name="chevron-forward-outline"></ion-icon>
+          </button>
+        </div>
+        </div>
+        <div class="col-span-12 md:col-span-3 "><div class="flex flex-col">
+          <img src="Lion.jpg" alt="Lion looking into the distance of the dessert">
+          <h4 class="text-amber-400 text-2xl pt-6">FEATURED ITEM TITLE</h4>
+          <p class="text-white text pt-6">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Pellentesque malesuada ligula sed tortor sollicitudin, a viverra
+            arcu commodo. Sed rhoncus, ligula nec porta .
+          </p>
+          <button class=" mr-auto cursor-pointer bg-black outline-amber-400 outline-1 text-white text-left p-2 mt-7">
+            FIND OUT MORE
+            <ion-icon class="pl-5" name="chevron-forward-outline"></ion-icon>
+          </button>
+        </div>
+        </div>
+        </div>
+    </div>
+        <div
+      id="controls-carousel"
+      class="relative w-full md:hidden p-4"
+      data-carousel="static">
+      <!-- Carousel wrapper -->
+      <div class="relative h-130 overflow-hidden rounded-lg md:h-96">
+        <!-- Item 1 -->
+        <div class="hidden duration-700 ease-in-out px-3" data-carousel-item>
+          <img src="Lion.jpg" class="relative block w-max" alt="..." />
+          <h4 class="text-amber-400 text-2xl pt-6">FEATURED ITEM TITLE</h4>
+          <p class="text-white text pt-6">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Pellentesque malesuada ligula sed tortor sollicitudin, a viverra
+            arcu commodo. Sed rhoncus, ligula nec porta .
+          </p>
+          <button
+            class=" mr-auto cursor-pointer bg-black outline-amber-400 outline-1 text-white text-left p-2 mt-7">
+            FIND OUT MORE
+            <ion-icon class="pl-5" name="chevron-forward-outline"></ion-icon>
+          </button>
+        </div>
+        <!-- Item 2 -->
+
+        <div class="hidden duration-700 ease-in-out px-3" data-carousel-item>
+          <img src="Lion.jpg" class="relative block w-max" alt="..." />
+          <h4 class="text-amber-400 text-2xl pt-6">FEATURED ITEM TITLE</h4>
+          <p class="text-white text pt-6">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Pellentesque malesuada ligula sed tortor sollicitudin, a viverra
+            arcu commodo. Sed rhoncus, ligula nec porta .
+          </p>
+          <button
+            class=" mr-auto cursor-pointer bg-black outline-amber-400 outline-1 text-white text-left p-2 mt-7">
+            FIND OUT MORE
+            <ion-icon class="pl-5" name="chevron-forward-outline"></ion-icon>
+          </button>
+        </div>
+        <!-- Item 3 -->
+        <div class="hidden duration-700 ease-in-out px-3" data-carousel-item>
+          <img src="Lion.jpg" class="relative block w-max" alt="..." />
+          <h4 class="text-amber-400 text-2xl pt-6">FEATURED ITEM TITLE</h4>
+          <p class="text-white text pt-6">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Pellentesque malesuada ligula sed tortor sollicitudin, a viverra
+            arcu commodo. Sed rhoncus, ligula nec porta .
+          </p>
+          <button
+            class=" mr-auto cursor-pointer bg-black outline-amber-400 outline-1 text-white text-left p-2 mt-7">
+            FIND OUT MORE
+            <ion-icon class="pl-5" name="chevron-forward-outline"></ion-icon>
+          </button>
+        </div>
+        <!-- Item 4 -->
+        <div class="hidden duration-700 ease-in-out px-3" data-carousel-item>
+          <img src="Lion.jpg" class="relative block w-max" alt="..." />
+          <h4 class="text-amber-400 text-2xl pt-6">FEATURED ITEM TITLE</h4>
+          <p class="text-white text pt-6">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Pellentesque malesuada ligula sed tortor sollicitudin, a viverra
+            arcu commodo. Sed rhoncus, ligula nec porta .
+          </p>
+          <button
+            class=" mr-auto cursor-pointer bg-black outline-amber-400 outline-1 text-white text-left p-2 mt-7">
+            FIND OUT MORE
+            <ion-icon class="pl-5" name="chevron-forward-outline"></ion-icon>
+          </button>
+        </div>
+        <!-- Item 5 -->
+        <div class="hidden duration-700 ease-in-out px-3" data-carousel-item>
+          <img src="Lion.jpg" class="relative block w-max" alt="..." />
+          <h4 class="text-amber-400 text-2xl pt-6">FEATURED ITEM TITLE</h4>
+          <p class="text-white text pt-6">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Pellentesque malesuada ligula sed tortor sollicitudin, a viverra
+            arcu commodo. Sed rhoncus, ligula nec porta .
+          </p>
+          <button
+            class="mr-auto cursor-pointer bg-black outline-amber-400 outline-1 text-white text-left p-2 mt-7">
+            FIND OUT MORE
+            <ion-icon class="pl-5" name="chevron-forward-outline"></ion-icon>
+          </button>
+        </div>
+      </div>
+      <!-- Slider controls -->
+      <button
+        type="button"
+        class="absolute top-0 start-0 z-30 flex items-end justify-center h-full px-4 cursor-pointer group focus:outline-none"
+        data-carousel-prev>
+        <span
+          class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+          <svg
+            class="w-4 h-4 text-white dark:text-gray-800 rtl:rotate-180"
+            aria-hidden="true"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 6 10">
+            <path
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M5 1 1 5l4 4" />
+          </svg>
+          <span class="sr-only">Previous</span>
+        </span>
+      </button>
+      <button
+        type="button"
+        class="absolute top-0 end-0 z-30 flex items-end justify-center h-full px-4 cursor-pointer group focus:outline-none"
+        data-carousel-next>
+        <span
+          class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+          <svg
+            class="w-4 h-4 text-white dark:text-gray-800 rtl:rotate-180"
+            aria-hidden="true"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 6 10">
+            <path
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="m1 9 4-4-4-4" />
+          </svg>
+          <span class="sr-only">Next</span>
+        </span>
+      </button>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-12  md:justify-between gap-6 md:mx-24 md:mt-20 mx-4 mb-8 content-center">
+      <div class="col-span-12 md:col-span-6 flex flex-col  align-middle m-auto">
+        <span
+          class="text-5xl font-(family-name:Oswald-light) font-light relative bg-black text-white dark:bg-gray-900 dark:text-white"
+          >IMAGE & TEXT SLICE</span>
+          <h4 class="text-white text text-2xl pt-6">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Pellentesque malesuada.
+          </h4>
+          <p class="text-white pt-6">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Pellentesque malesuada ligula sed tortor sollicitudin, a viverra
+            arcu commodo. Sed rhoncus, ligula nec porta.
+          </p>
+          <button
+          class="w-[35%] h-10 cursor-pointer bg-amber-400 text-neutral-950 font-(family-name:Open_Sans) duration-500 px-6 py-2 mx-3- md:my-20  hover:bg-amber-500">
+          FIND OUT MORE
+        </button>
+
+      </div>
+      <div class="col-span-12 md:col-span-6">
+        <div class="w-full h-full max-h-screen overflow-hidden grow-0">
+          <img
+            src="Elephant.jpg"
+            alt="Elephant drinking water "
+            class="w-full h-full overflow-hidden object-cover transform origin-left scale-105 object-[10%_10%] " />
+        </div>
+      </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+
+    <!-- SLIDER END -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script>
+      function Menu(e) {
+        let list = document.querySelector("ul");
+
+        e.name === "menu"
+          ? ((e.name = "close"),
+            list.classList.add("top-[80px]"),
+            list.classList.add("opacity-100"))
+          : ((e.name = "menu"),
+            list.classList.remove("top-[80px]"),
+            list.classList.remove("opacity-100"));
+      }
+    </script>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script>
+      function Menu(e) {
+        let list = document.querySelector("ul");
+
+        e.name === "menu"
+          ? ((e.name = "close"),
+            list.classList.add("top-[80px]"),
+            list.classList.add("opacity-100"))
+          : ((e.name = "menu"),
+            list.classList.remove("top-[80px]"),
+            list.classList.remove("opacity-100"));
+      }
+    </script>
+  </body>
+</html>
